@@ -1,0 +1,12 @@
+# Ignorar modelos y archivos grandes
+app/voices/
+app/engines/
+resources/temp/
+dist/
+build/
+clone_engine/
+*.onnx
+*.json
+*.wav
+*.exe
+*.spec
